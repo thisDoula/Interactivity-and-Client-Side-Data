@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Products</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Our Bakery Products</h1>
+    <p>Everyday favorites and made-to-order treats.</p>
+  </header>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" aria-current="page">Our Products</a></li>
+      <li><a href="about.html">About the Bakery</a></li>
+      <li><a href="contact.html">Contact and Pre-Orders</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section class="interactive-tools" aria-labelledby="browse-heading">
+      <h2 id="browse-heading">Find Your Bakery Favorites</h2>
+      <label for="product-filter">Filter products:</label>
+      <select id="product-filter" name="product_filter">
+        <option value="all">All products</option>
+        <option value="breads">Breads</option>
+        <option value="pastries">Pastries</option>
+        <option value="cakes">Cakes</option>
+      </select>
+      <p id="filter-status" class="status-message" aria-live="polite">Showing all bakery favorites.</p>
+      <p id="favorite-count" class="status-message" aria-live="polite">0 saved favorites</p>
+      <p class="small-note">Use the favorite buttons to save items in this browser. Your choices remain after you refresh the page.</p>
+    </section>
+    <div class="product-grid">
+      <section data-product-card data-category="breads">
+        <h2>Breads</h2>
+        <img src="assets/bakery-bread.svg" alt="Freshly baked artisan bread loaf displayed at North Star Bakery">
+        <p>Choose from crusty everyday loaves and rotating small-batch breads.</p>
+        <p><strong>Sample price range:</strong> $4–$9 per loaf; confirm current prices in store.</p>
+        <button type="button" class="favorite-button" data-favorite="artisan-bread" aria-pressed="false">♡ Add to favorites</button>
+      </section>
+      <section data-product-card data-category="breads">
+        <h2>Our Signature Loaf</h2>
+        <figure>
+          <img src="assets/bakery-signature-loaf.svg" alt="North Star Bakery signature loaf with a golden crust and rustic scoring">
+          <figcaption>Our Signature Loaf: a hearty, hand-shaped bread baked in small batches.</figcaption>
+        </figure>
+        <p>Ask the bakery team about daily availability and reserving a loaf for pickup.</p>
+        <button type="button" class="favorite-button" data-favorite="signature-loaf" aria-pressed="false">♡ Add to favorites</button>
+      </section>
+      <section data-product-card data-category="pastries">
+        <h2>Pastries</h2>
+        <p>Browse flaky morning pastries, cookies, and rotating seasonal treats.</p>
+        <p><strong>Sample price range:</strong> $2–$6 each; confirm current prices in store.</p>
+        <button type="button" class="favorite-button" data-favorite="morning-pastries" aria-pressed="false">♡ Add to favorites</button>
+      </section>
+    </div>
+    <section data-product-card data-category="cakes">
+      <h2>Cakes and Special Orders</h2>
+      <p>We welcome inquiries for birthday cakes and event desserts. Share your preferred date, serving needs, and design ideas through our pre-order form.</p>
+      <p><strong>Sample price range:</strong> $25–$75 and up, depending on size and design; final quotes are provided by the bakery.</p>
+      <p>Prices shown are planning examples only, not confirmed menu prices. No online checkout is offered on this informational website.</p>
+      <p><a class="button-link" href="contact.html">Request a pre-order</a></p>
+      <button type="button" class="favorite-button" data-favorite="celebration-cakes" aria-pressed="false">♡ Add to favorites</button>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 North Star Bakery.</p>
+    <p><a href="index.html">Return to the home page</a></p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
